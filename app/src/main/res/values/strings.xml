@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Travel App</string>
+    <string name="explorer_the_nworld_with_us">Explorer the\nWorld with us</string>
+    <string name="get_started">Get Started</string>
+    <string name="street_address_city">Street,Address,City,...</string>
+    <string name="search">Search</string>
+</resources>
